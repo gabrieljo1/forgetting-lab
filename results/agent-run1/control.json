@@ -1,0 +1,24 @@
+{
+  "control": {
+    "split": {
+      "accuracy": 0.9618,
+      "accuracy_sd": 0.0023,
+      "forgetting": 0.039,
+      "per_seed_accuracy": [
+        0.963,
+        0.9591,
+        0.9632
+      ]
+    },
+    "permuted": {
+      "accuracy": 0.9298,
+      "accuracy_sd": 0.0021,
+      "forgetting": 0.041,
+      "per_seed_accuracy": [
+        0.9311,
+        0.9274,
+        0.931
+      ]
+    }
+  }
+}

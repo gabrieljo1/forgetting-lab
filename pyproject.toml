@@ -28,6 +28,7 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 110
+extend-exclude = ["results"]  # proposals are kept exactly as the agent wrote them
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "SIM"]
