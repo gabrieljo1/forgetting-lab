@@ -1,7 +1,7 @@
 """The loop between an agent and the evaluator. The agent only ever sees the workspace folder.
 
-    python -m lab.submit --new workspace/run1                    make a folder for the agent
-    python -m lab.submit workspace/run1 --note "what changed"    score its method.py and log it
+    python -m lab.submit --new ../agent-run1                    make a folder for the agent
+    python -m lab.submit ../agent-run1 --note "what changed"    score its method.py and log it
 """
 import argparse
 import json

@@ -11,9 +11,8 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 
-# Data and agent folders
+# Data
 data/
-workspace/
 
 # Local tool settings
 .claude/settings.local.json
