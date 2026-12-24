@@ -4,7 +4,7 @@ import copy
 import torch
 import torch.nn.functional as F
 
-STRENGTH = 1.0
+STRENGTH = 0.3
 TEMPERATURE = 2.0
 
 

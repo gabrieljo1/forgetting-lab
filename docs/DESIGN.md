@@ -45,3 +45,18 @@ def learn_task(model, x, y, memory):
 - **2 MiB of memory for everyone.** It fits EWC's two copies of the weights, or about 2,600 images. All methods get the same bytes.
 - **Settings are chosen on development seeds only.** The sealed seeds and the test set are for the final table.
 - **The agent must be a separate session.** Whoever wrote the evaluator has read it, so they can't also be the blind agent.
+
+## How the baseline settings were chosen
+
+On 24 December 2026, three strengths each for EWC and LwF were scored on the development seeds. The one with the best mean over both benchmarks was kept. Replay and plain fine-tuning were not tuned.
+
+| Method | Strength | Split accuracy | Permuted accuracy |
+| --- | ---: | ---: | ---: |
+| EWC | **10** | 19.8% | 80.7% |
+| EWC | 100 | 19.8% | 79.6% |
+| EWC | 1000 | 20.3% | 62.9% |
+| LwF | **0.3** | 19.7% | 60.6% |
+| LwF | 1 | 19.7% | 47.5% |
+| LwF | 3 | 19.7% | 25.7% |
+
+Both best values are at the low edge of the search, so a finer search might do slightly better. Plain fine-tuning scored 19.8% and 61.8% on the same seeds, and replay 93.2% and 90.2%.

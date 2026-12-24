@@ -5,7 +5,7 @@ Weights that mattered for old tasks, by the diagonal Fisher information, are pul
 import torch
 import torch.nn.functional as F
 
-STRENGTH = 1000.0
+STRENGTH = 10.0
 FISHER_IMAGES = 1000
 
 
