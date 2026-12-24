@@ -1,8 +1,10 @@
 # Forgetting Lab
 
+[![CI](https://github.com/gabrieljo1/forgetting-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/gabrieljo1/forgetting-lab/actions/workflows/ci.yml)
+
 A small testbed that asks whether an AI agent can improve a continual-learning method when it can't see, edit or game its own scorer.
 
-**Result:** yes, on this small problem. In ten attempts a blind Claude Code session went from 92.3% to 98.3% on Split-MNIST and from 89.4% to 96.4% on Permuted-MNIST, on test images and seeds it never saw. About half of that gain comes from better training rather than a better memory ([see below](#where-the-gain-comes-from)).
+**Result:** yes, on this small problem. In ten attempts a blind Claude Code session beat the best baseline, scoring 98.3% against 92.3% on Split-MNIST and 96.4% against 89.4% on Permuted-MNIST, on test images and seeds it never saw. About half of that gain comes from better training rather than a better memory ([see below](#where-the-gain-comes-from)).
 
 ## The problem
 
