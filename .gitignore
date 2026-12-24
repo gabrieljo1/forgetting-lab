@@ -8,11 +8,17 @@
 # Python
 __pycache__/
 .venv/
+venv/
 .pytest_cache/
 .ruff_cache/
+.mypy_cache/
+.cache*
 
 # Data
 data/
+*.db
+*.sqlite*
+*.pt
 
 # Local tool settings
 .claude/settings.local.json
